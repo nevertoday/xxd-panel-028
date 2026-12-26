@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 028｜Isometric Micro-Landscape: places the subject of a photo into a refined minimal isometric miniature on paper, like a small model or architectural diorama cut out and set on a little paper base: simplified blocks, clean edges and a few tiny details that keep it recognisable, surrounded by wide whitespace with slight shadows for scale, in a limited palette drawn entirely from the photo and softened while keeping its warm-cool character, rendered with fine ink line, flat colour planes, light shadow and paper grain, plus a short title and a few small numbers or notes set along the base or the isometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-028 or asks for isometric miniature dioramas, paper-model architecture illustration or source-colour isometric art from a photo.",
-  "short_description": "等距微景观：把照片安放成一件用源图配色、墨线和纸面颗粒画出的等距微缩模型",
+  "short_description": "厚边方底板·等距轴测·案头小沙盘：把照片安放成一件用源图配色、墨线和纸面颗粒画出的等距微缩模型",
   "zh-CN": {
-    "name": "等距微景观",
+    "name": "厚边方底板·等距轴测·案头小沙盘",
+    "old_name": "等距微景观",
+    "open": "见过展厅里的方底座沙盘吗？天坛、蓝顶教堂连带一截火车窗，都齐边切在厚底板上，斜着俯看，旁印编号。",
+    "points": [
+      {
+        "title": "厚精装书托杯不显沉",
+        "text": "爱心拿铁那张用厚精装书当底座，书脊印着「COFFEE」和编号，杯旁摆着小立牌和四叶盆栽。书、杯碟和纸面全涂成浅米奶白，阴影也只扫了极淡一层，厚书托着瓷杯反倒不显沉。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "先落古堡再绕到后角楼",
+        "text": "大阪城那张原片左侧排着一蓝三灰四栋楼。成品把天守阁顶上黑金和绿瓦画得最浓，高楼收成三根淡色方柱退到左后角，眼睛先落在古堡上，顺着石垣绿树往左绕，才扫到后角小楼。",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "反过来想，拿掉脚下那块方底座，水带和石墙都没了断口，物件像飘在纸上，沙盘感当场就散了。等距视角（斜上方俯看、远近不变形）得配齐边方底座，模型感才立得住。",
+    "trick_prompt": "等距视角微缩模型插画，主体连同一小块地面齐边切入带厚度的方形底座，留大片米白纸面与淡投影；细墨线配柔和扁平色面，颜色从原图提纯。",
+    "when": "带空间层次的建筑和风景：古塔、海边小镇、火车窗景；一杯咖啡这类桌面静物也行。",
     "tagline": "把照片安放成一件用原图配色画出的等距纸上微缩模型，像一座小小的建筑沙盘。",
     "look": "主体被切下来，安放在一小块纸面或微型基座上，用等距视角、概括体块、清晰边缘和少量微小细节重新表达，仍一眼认得出来。四周是大片留白，靠体量对比、边缘裁切和轻微投影带出尺度感和一点孤独感，辅助元素很少。颜色全部从照片里取，归纳、提纯、柔化成有限色盘，保留原图的冷暖性格，不加无关的固定配色；用精细墨线、扁平色面、轻微阴影和纸张颗粒表现结构。文字是一个短标题加少量编号或短注，沿基座、水平轴或等距结构排列。",
     "traits": [
