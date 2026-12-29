@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 028｜Isometric Micro-Landscape: places the subject of a photo into a refined minimal isometric miniature on paper, like a small model or architectural diorama cut out and set on a little paper base: simplified blocks, clean edges and a few tiny details that keep it recognisable, surrounded by wide whitespace with slight shadows for scale, in a limited palette drawn entirely from the photo and softened while keeping its warm-cool character, rendered with fine ink line, flat colour planes, light shadow and paper grain, plus a short title and a few small numbers or notes set along the base or the isometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-028 or asks for isometric miniature dioramas, paper-model architecture illustration or source-colour isometric art from a photo.",
+  "skill_description": "XXD Panel 028｜Thick Square Base · Isometric Projection · Tabletop Diorama: places the subject of a photo into a refined minimal isometric miniature on paper, like a small model or architectural diorama cut out and set on a little paper base: simplified blocks, clean edges and a few tiny details that keep it recognisable, surrounded by wide whitespace with slight shadows for scale, in a limited palette drawn entirely from the photo and softened while keeping its warm-cool character, rendered with fine ink line, flat colour planes, light shadow and paper grain, plus a short title and a few small numbers or notes set along the base or the isometric axes. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-028 or asks for isometric miniature dioramas, paper-model architecture illustration or source-colour isometric art from a photo. Formerly Isometric Micro-Landscape.",
   "short_description": "厚边方底板·等距轴测·案头小沙盘：把照片安放成一件用源图配色、墨线和纸面颗粒画出的等距微缩模型",
   "zh-CN": {
     "name": "厚边方底板·等距轴测·案头小沙盘",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Isometric Micro-Landscape",
+    "name": "Thick Square Base · Isometric Projection · Tabletop Diorama",
+    "old_name": "Isometric Micro-Landscape",
+    "open": "Ever seen those square-base scale models in an exhibition hall? The Temple of Heaven, a blue-domed church, and a slice of train window are all cut flush with the edges of thick bases, seen from above at an angle with a number printed alongside.",
+    "points": [
+      {
+        "title": "Thick hardback, light feel",
+        "text": "In the heart-latte poster, a thick hardback book serves as the base, with “COFFEE” and a number printed on the spine. Beside the cup sit a small standing card and a tiny potted plant with four leaves. The book, cup, saucer, and paper are all painted in pale milky cream, with only a very faint wash for the shadows. So a thick book holding up a porcelain cup doesn't look heavy at all.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "Castle first, back towers last",
+        "text": "In the Osaka Castle poster, the original photo has four buildings lined up on the left: one blue and three grey. The finished piece gives the keep's black-and-gold top tier and green tiled roofs the richest colour, while reducing the high-rises to three pale rectangular columns pushed into the back-left corner. Your eye lands on the castle first, follows the stone wall and green trees round to the left, and only then catches the small buildings in the back corner.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "Think of it the other way round. Take away that square base underneath, and the strip of water and stone wall lose their cut edges, leaving everything floating on paper and breaking the diorama feel at once. An isometric projection (angled down from above with no shrinking in the distance) needs a flush-cut square base for that model feel to hold together.",
+    "trick_prompt": "Isometric projection miniature model illustration, the main subject and a small patch of ground cut flush with the edges of a thick square base, leaving wide warm off-white paper space and pale cast shadows; fine ink lines with soft flat colour planes, clean colours drawn from the original photo.",
+    "when": "Architecture and landscapes with depth, such as old pagodas, seaside towns, or a train-window view. Tabletop still lifes like a cup of coffee work too.",
     "tagline": "Sets your photo down as an isometric paper miniature in its own colours, like a small architectural model.",
     "look": "The subject is cut out and set on a small piece of paper or a tiny base, rebuilt in isometric view with simplified blocks, clean edges and a few small details, and still recognisable at a glance. Wide whitespace surrounds it, with contrast of mass, cropped edges and soft shadows giving a sense of scale and a touch of solitude; extras are kept to a minimum. Every colour comes from the photo, gathered, purified and softened into a limited palette that keeps its warm-cool character, with no unrelated stock colours; structure is drawn with fine ink line, flat planes of colour, light shadow and paper grain. Text is a short title with a few numbers or brief notes set along the base, the horizontal axis or the isometric structure.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "アイソメトリック・ミニ風景",
-    "tagline": "写真を、元の色で描いた紙の上のアイソメトリックなミニチュア模型、小さな建築ジオラマのように置き直します。",
+    "name": "厚みのある四角い台座・アイソメトリック・卓上ミニジオラマ",
+    "old_name": "アイソメトリック・ミニ風景",
+    "open": "展示室にある四角い台座のジオラマを見たことはありますか。天壇や青い屋根の教会、列車の窓の一部まで、どれも厚い台座の縁でぴたりと切りそろえられ、斜め上から見下ろす構図で脇に番号が印刷されています。",
+    "points": [
+      {
+        "title": "厚いハードカバーでも軽やかな1杯",
+        "text": "ハートのラテの1枚は、厚いハードカバーを台座にしています。背表紙には「COFFEE」と番号が印刷され、カップの横には小さなスタンドカードと葉が4枚の鉢植えが並びます。本もカップとソーサーも紙面もすべて淡いアイボリーでまとめ、影もごく薄くのせただけなので、厚い本で磁器のカップを支えているのに、かえって重く見えません。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "先に城、ぐるりと左奥のビルへ",
+        "text": "大阪城の1枚では、元の写真の左側に青いビルが1棟、グレーのビルが3棟の計4棟並んでいます。仕上がりでは、天守閣上部の黒と金、それに緑の瓦をいちばん濃く描き、高いビルは淡い色の四角柱3本にまとめて左奥の角へ退かせています。視線はまず城に落ち、石垣と緑の木々をたどって左へ回り込んでから、ようやく奥の角の小さなビルに届きます。",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "逆に考えてみてください。足元の四角い台座を外してしまうと、堀の水も石垣も切り口がなくなり、建物が紙の上に浮いているように見えて、ジオラマらしさが一気に薄れます。アイソメトリック（斜め上から見下ろし、遠くても小さくならない見方）は、縁までぴたりと切りそろえた四角い台座と組み合わせてこそ、模型としての存在感がしっかり出ます。",
+    "trick_prompt": "アイソメトリックのミニチュア模型イラスト。被写体を小さな地面ごと厚みのある四角い台座の縁でぴたりと切りそろえて収め、淡いアイボリーの紙面を広く残して薄い影を添える。繊細なインク線と柔らかなフラットな色面で構成し、元写真から抽出した色をすっきり整える。",
+    "when": "奥行きや重なりのある建築や風景に向いています。古い塔、海辺の小さな町、列車の車窓のほか、1杯のコーヒーのような卓上の静物にも合います。",
+    "tagline": "写真を、元の配色で描いたアイソメトリックのミニチュア模型として、小さな建築ジオラマのように紙の上に収めます。",
     "look": "主役を切り取り、小さな紙片やミニチュアの台座に載せ、アイソメトリックの視点、まとめた量塊、くっきりした縁、少しの小さな細部で描き直します。それでも一目でそれとわかります。まわりは大きな余白で、量感の対比、縁の切り取り、軽い影でスケール感と少しの孤独感を出し、補助の要素はごくわずかです。色はすべて写真から取り、まとめ、澄ませ、やわらげて限られたパレットにし、元の写真の寒暖の性格を残して、関係のない決まった配色は加えません。構造は細い墨線、平らな色面、軽い影、紙の粒子で表します。文字は短いタイトルと少しの番号や短い注記で、台座、水平の軸、アイソメトリックの構造に沿って並べます。",
     "traits": [
-      "正投影アイソメ",
+      "アイソメトリック（正投影）",
       "ミニチュアの台座",
-      "限られたパレット",
-      "細い墨線",
+      "色数を絞った配色",
+      "繊細なインク線",
       "紙の上のイラスト"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "아이소메트릭 미니 풍경",
-    "tagline": "사진을 원래 색으로 그린 종이 위 아이소메트릭 미니어처 모형, 작은 건축 디오라마처럼 놓아 둡니다.",
+    "name": "두꺼운 사각 받침대 · 아이소메트릭 투영 · 디오라마",
+    "old_name": "아이소메트릭 미니 풍경",
+    "open": "전시관에 놓인 네모난 디오라마를 본 적 있나요? 천단, 파란 지붕 성당, 기차 창문 일부까지 모두 두꺼운 사각 받침대에 맞춰 깔끔하게 잘려 있고, 비스듬히 위에서 내려다보는 그림 옆에는 번호가 찍혀 있어요.",
+    "points": [
+      {
+        "title": "두꺼운 양장본 위 가벼운 잔",
+        "text": "하트 라테 그림에서는 두꺼운 양장본을 받침대로 삼았어요. 책등에 'COFFEE'와 번호가 찍혀 있고, 잔 옆에는 작은 삼각 입간판과 잎 네 개짜리 화분을 놓았죠. 책, 잔과 잔받침, 종이 배경까지 온통 연한 크림색과 우윳빛으로 맞추고 그림자도 아주 옅게만 깔아서, 두꺼운 책이 도자기 잔을 받치고 있는데도 오히려 무거워 보이지 않아요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "옛 성 먼저, 모서리 건물은 나중에",
+        "text": "오사카성 원본 사진 왼쪽에는 파란 건물 하나와 회색 건물 셋, 모두 네 동이 늘어서 있어요. 완성 그림에서는 천수각 꼭대기의 검정과 금빛, 초록빛 기와를 가장 진하게 살리고, 고층 건물들은 옅은 색 사각 기둥 세 개로 줄여 왼쪽 뒤 모서리로 물러나게 했죠. 덕분에 시선이 먼저 옛 성에 닿고, 돌 성벽과 초록 나무를 따라 왼쪽으로 돌아야 뒤쪽 모서리의 작은 건물들이 슬쩍 눈에 들어와요.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "반대로 생각해 보면, 아래의 사각 받침대를 빼는 순간 물길과 돌 성벽의 잘린 단면이 사라져서 사물이 종이 위에 붕 뜬 것처럼 보여요. 디오라마 느낌도 바로 깨지고 말죠. 비스듬히 위에서 내려다보되 거리에 따라 크기가 변하지 않는 아이소메트릭 투영은 이렇게 가장자리를 반듯하게 잘라 낸 사각 받침대와 함께 써야 모형 느낌이 제대로 살아나요.",
+    "trick_prompt": "아이소메트릭 투영의 미니어처 모형 일러스트. 주 피사체와 작은 바닥 한 조각을 두께 있는 사각 받침대 가장자리에 딱 맞게 잘라 넣고, 넓은 미색 종이 여백과 옅은 그림자를 남김. 섬세한 잉크 선에 부드러운 평면 색면을 얹고, 색은 원본 사진에서 뽑아 깔끔하게 정제함.",
+    "when": "앞뒤 공간감이 살아 있는 건물이나 풍경에 잘 어울려요. 옛 탑, 바닷가 마을, 기차 창밖 풍경, 그리고 커피 한 잔 같은 책상 위 정물도 좋아요.",
+    "tagline": "사진을 종이 위에 원본 색으로 그린 아이소메트릭 미니어처 모형으로, 작은 건축 디오라마처럼 옮겨 놓습니다.",
     "look": "주인공을 잘라 내 작은 종이 조각이나 미니 받침대 위에 올리고, 아이소메트릭 시점, 단순화한 덩어리, 깔끔한 가장자리, 약간의 작은 디테일로 다시 표현하며, 그래도 한눈에 알아볼 수 있습니다. 둘레는 넓은 여백이고, 부피 대비, 가장자리 잘림, 옅은 그림자로 크기감과 약간의 고독감을 주며 보조 요소는 아주 적습니다. 색은 모두 사진에서 가져와 정리하고 맑게 다듬고 부드럽게 한 한정 팔레트로 만들며, 원본의 차갑고 따뜻한 성격을 지키고 상관없는 고정 배색은 넣지 않습니다. 구조는 가는 먹선, 평평한 색면, 옅은 그림자, 종이 결로 나타냅니다. 글자는 짧은 제목과 약간의 번호나 짧은 메모로, 받침대, 수평축, 아이소메트릭 구조를 따라 놓입니다.",
     "traits": [
-      "정투영 아이소메트릭",
+      "아이소메트릭 투영",
       "미니어처 받침대",
-      "한정 팔레트",
-      "가는 먹선",
+      "제한된 팔레트",
+      "섬세한 잉크 선",
       "종이 위 일러스트"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "منظر مصغّر متساوي القياس",
-    "tagline": "يضع صورتك نموذجاً مصغّراً متساوي القياس على الورق بألوانها نفسها، كمجسّم معماري صغير.",
+    "name": "قاعدة مربعة سميكة · إسقاط متساوي القياس · مجسم مكتبي مصغر",
+    "old_name": "منظر مصغّر متساوي القياس",
+    "open": "هل رأيت يوماً مجسمات صالات العرض ذات القاعدة المربعة؟ معبد السماء، وكنيسة بقبة زرقاء، وجزء من نافذة قطار، كلها مقصوصة بمحاذاة حافة قاعدة سميكة، تُرى من الأعلى بزاوية مائلة وإلى جانبها رقم مطبوع.",
+    "points": [
+      {
+        "title": "كتاب سميك يحمل الفنجان بخفة",
+        "text": "في صورة اللاتيه برسمة قلب، يقوم كتاب سميك بغلاف مقوى بدور القاعدة. على كعب الكتاب كلمة «COFFEE» ورقم، وبجانب الفنجان بطاقة طاولة صغيرة مطوية ونبتة أصيص بأربع أوراق. الكتاب والفنجان والصحن وخلفية الورق كلها ملوّنة بأبيض كريمي فاتح مائل إلى البيج، والظل ليس إلا مسحة خفيفة جداً، فلا يبدو الكتاب السميك ثقيلاً رغم أنه يحمل فنجان الخزف.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "القلعة أولاً ثم مباني الزاوية الخلفية",
+        "text": "في صورة قلعة أوساكا، تظهر أربعة مبانٍ متراصة على يسار اللقطة الأصلية: واحد أزرق وثلاثة رمادية. في العمل النهائي، رُسمت القمة السوداء والذهبية والقرميد الأخضر في البرج الرئيسي بأعمق الألوان، بينما اختُصرت الأبراج العالية إلى ثلاثة أعمدة مربعة باهتة تتراجع إلى الزاوية الخلفية اليسرى. وهكذا تقع العين أولاً على القلعة القديمة، ثم تمضي يساراً مع الجدار الحجري والأشجار الخضراء، قبل أن تلمح المباني الصغيرة في الزاوية الخلفية.",
+        "sample": "sample-03.jpg"
+      }
+    ],
+    "trick": "فكّر بالعكس: لو أزلت القاعدة المربعة من الأسفل، لفقد شريط الماء والجدار الحجري حافة القطع، وبدت العناصر كأنها تطفو على الورق، وتلاشى إحساس المجسم فوراً. الإسقاط المتساوي القياس (نظرة مائلة من الأعلى لا تتشوه فيها المسافات) يحتاج إلى قاعدة مربعة مقطوعة الحواف باستقامة حتى يثبت إحساس النموذج المصغر.",
+    "trick_prompt": "رسم توضيحي لنموذج مصغر بإسقاط متساوي القياس، يُوضَع فيه الموضوع مع رقعة صغيرة من الأرض مقطوعة باستقامة بمحاذاة حواف قاعدة مربعة سميكة، مع مساحة واسعة من ورق أبيض مائل إلى البيج وظل مسقط خفيف؛ خطوط حبر دقيقة مع مساحات لونية مسطحة ناعمة، وألوان مستخلصة ومنقاة من الصورة الأصلية.",
+    "when": "العمارة والمناظر الطبيعية ذات العمق المكاني: الأبراج القديمة، والبلدات الساحلية، ومشهد من نافذة قطار؛ ويصلح هذا الأسلوب أيضاً لطبيعة صامتة على المكتب مثل فنجان قهوة.",
+    "tagline": "يضع صورتك على الورق في هيئة نموذج مصغر مرسوم بألوانها نفسها وبإسقاط متساوي القياس، كمجسم معماري صغير.",
     "look": "يُقتطع العنصر ويوضع على قطعة ورق صغيرة أو قاعدة مصغّرة، ويُعاد بناؤه بمنظور متساوي القياس وكتل مبسّطة وحواف نظيفة وبعض التفاصيل الصغيرة، ويبقى معروفاً من النظرة الأولى. يحيط به فراغ واسع، ويمنح تباين الكتل والحواف المقصوصة والظلال الخفيفة إحساساً بالحجم ولمسة من العزلة، مع أقل قدر من العناصر المساعدة. تُؤخذ الألوان كلها من الصورة، وتُجمع وتُنقّى وتُليَّن في لوحة محدودة تحفظ طابعها الدافئ والبارد، بلا ألوان جاهزة لا علاقة لها بها، وتُرسم البنية بخطوط حبر رفيعة ومساحات لونية مسطّحة وظل خفيف وحبيبات الورق. النص عنوان قصير مع أرقام قليلة أو ملاحظات موجزة على امتداد القاعدة أو المحور الأفقي أو البنية المتساوية القياس.",
     "traits": [
-      "منظور متساوي القياس",
-      "قاعدة مصغّرة",
+      "إسقاط متعامد متساوي القياس",
+      "قاعدة مصغرة",
       "لوحة ألوان محدودة",
-      "خط حبر رفيع",
-      "رسم على الورق"
+      "خطوط حبر دقيقة",
+      "رسم توضيحي على الورق"
     ],
     "good": [
       "مبانٍ وزوايا شوارع: مقهى، بيت قديم، محطة صغيرة، درجات حجرية",

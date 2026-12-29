@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 028｜Isometric Micro-Landscape
+# XXD Panel 028｜Thick Square Base · Isometric Projection · Tabletop Diorama
 
 **Sets your photo down as an isometric paper miniature in its own colours, like a small architectural model.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Ever seen those square-base scale models in an exhibition hall? The Temple of Heaven, a blue-domed church, and a slice of train window are all cut flush with the edges of thick bases, seen from above at an angle with a number printed alongside.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Thick hardback, light feel"><br><strong>Thick hardback, light feel</strong><br>In the heart-latte poster, a thick hardback book serves as the base, with “COFFEE” and a number printed on the spine. Beside the cup sit a small standing card and a tiny potted plant with four leaves. The book, cup, saucer, and paper are all painted in pale milky cream, with only a very faint wash for the shadows. So a thick book holding up a porcelain cup doesn't look heavy at all.</td>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090447110168822128"><img src="./assets/examples/sample-03.jpg" alt="Castle first, back towers last"></a><br><strong>Castle first, back towers last</strong><br>In the Osaka Castle poster, the original photo has four buildings lined up on the left: one blue and three grey. The finished piece gives the keep's black-and-gold top tier and green tiled roofs the richest colour, while reducing the high-rises to three pale rectangular columns pushed into the back-left corner. Your eye lands on the castle first, follows the stone wall and green trees round to the left, and only then catches the small buildings in the back corner.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Think of it the other way round. Take away that square base underneath, and the strip of water and stone wall lose their cut edges, leaving everything floating on paper and breaking the diorama feel at once. An isometric projection (angled down from above with no shrinking in the distance) needs a flush-cut square base for that model feel to hold together.
+
+Copy this line:
+
+> Isometric projection miniature model illustration, the main subject and a small patch of ground cut flush with the edges of a thick square base, leaving wide warm off-white paper space and pale cast shadows; fine ink lines with soft flat colour planes, clean colours drawn from the original photo.
+
+**When to use it:** Architecture and landscapes with depth, such as old pagodas, seaside towns, or a train-window view. Tabletop still lifes like a cup of coffee work too.
+
+**Formerly:** Isometric Micro-Landscape<br>**Keywords:** Orthographic isometric · Miniature base · Limited palette · Fine ink line · Illustration on paper
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 028 prompt.
 
-- **What it looks like:** The subject is cut out and set on a small piece of paper or a tiny base, rebuilt in isometric view with simplified blocks, clean edges and a few small details, and still recognisable at a glance. Wide whitespace surrounds it, with contrast of mass, cropped edges and soft shadows giving a sense of scale and a touch of solitude; extras are kept to a minimum. Every colour comes from the photo, gathered, purified and softened into a limited palette that keeps its warm-cool character, with no unrelated stock colours; structure is drawn with fine ink line, flat planes of colour, light shadow and paper grain. Text is a short title with a few numbers or brief notes set along the base, the horizontal axis or the isometric structure.
-- **Keywords:** Orthographic isometric · Miniature base · Limited palette · Fine ink line · Illustration on paper
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
